@@ -27,8 +27,8 @@
 
 | Project | What it is | Stack |
 | :-- | :-- | :-- |
-| 🦾 [**3D-Printed 5-DOF Robotic Arm**](https://github.com/vi-nay15/3D-Printed-5-Dof-Robotic-Arm) | 3D-printed embedded manipulator with a custom serial control protocol and differential gripper actuation logic | C++ · Embedded |
-| 🌊 [**Teleoperated Underwater Welding ROV**](https://github.com/vi-nay15/Teleoperated-Underwater-bot-Welding-Bot) | ROV for SMAW-based marine infrastructure repair with automated electrode handling and seam stabilisation | C++ · Robotics |
+| 🦾 [**3D-Printed 5-DOF Robotic Arm**](https://github.com/vi-nay15/3D-Printed-5-Dof-Robotic-Arm) <br/><sub>fork of [Ankur-95/5-Dof-Robotic-Arm](https://github.com/Ankur-95/5-Dof-Robotic-Arm)</sub> | 3D-printed embedded manipulator with a custom serial control protocol and differential gripper actuation logic | C++ · Embedded |
+| 🌊 [**Teleoperated Underwater Welding ROV**](https://github.com/vi-nay15/Teleoperated-Underwater-bot-Welding-Bot) <br/><sub>fork of [Ankur-95/Teleoperated-Underwater-Welding-Bot](https://github.com/Ankur-95/Teleoperated-Underwater-Welding-Bot)</sub> | ROV for SMAW-based marine infrastructure repair with automated electrode handling and seam stabilisation | C++ · Robotics |
 | 🧠 [**Last Minute Life Saver**](https://github.com/vi-nay15/last-minute-life-saver) | AI productivity assistant built on Gemini. Turns chaotic schedules into structured, personalised day plans | TypeScript · Gemini |
 | 🎨 [**Portfolio**](https://github.com/vi-nay15/portfolio) | My personal portfolio site | CSS |
 
